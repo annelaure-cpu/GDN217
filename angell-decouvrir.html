@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Découvrir Angell : la promesse, puis les difficultés</title>
+<meta name="author" content="Anne-Laure Thomas">
+<meta name="description" content="GDN217, Cnam : ce que le vélo Angell avait de nouveau en 2019, qui le concevait, ce qui s'est passé ensuite, et ce que deviennent les vélos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#1f2a30;--mute:#5c6670;--line:#dde3e7;--soft:#eef1f3;--acc:#e4572e;--accsoft:#fce6df;--slate:#1f2a30;--kink:#18474f;--open:#1d9b9b;--opensoft:#dff2f2;--closed:#b83c18;--warn:#fff6c9;--warnink:#7a6510}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em}
+h2{font-size:30px}h3{font-size:20px}
+p{margin:0 0 1em;max-width:90ch}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.small{font-size:14px;color:var(--mute)}
+.scroll{overflow-x:auto}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+.hero{background:var(--slate);color:#f3f5f6}
+.hero .wrap{padding-top:48px;padding-bottom:40px}
+.hero h1{font-size:clamp(34px,5vw,50px);color:#fff;max-width:22ch}
+.kicker{font-size:15px;color:#c9d2d8;margin-bottom:14px}
+.lead{font-size:20px;color:#e3e8eb}
+.lead b{color:#ff8a66;font-weight:600}
+.dates{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:30px;padding-top:22px;border-top:1px solid #3a4a53}
+.dates div{font-size:15px;color:#c9d2d8}
+.dates b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:20px;color:#fff;margin-bottom:4px}
+.dates .bad b{color:#ff8a66}
+@media(max-width:760px){.dates{grid-template-columns:repeat(2,minmax(0,1fr))}}
+nav.scroll{display:flex;gap:18px;padding:14px 20px;max-width:1240px;margin:0 auto;font-size:15px;white-space:nowrap}
+nav a{flex:none;text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0}
+.cards div{background:var(--soft);border-radius:10px;padding:18px 20px}
+.cards p{font-size:16px;margin:0}
+@media(max-width:820px){.cards{grid-template-columns:minmax(0,1fr)}}
+.video{display:flex;gap:16px;align-items:center;background:var(--slate);color:#eef2f4;border-radius:10px;padding:16px 20px;text-decoration:none;max-width:760px}
+.video .play{flex:none;width:44px;height:44px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
+.video .play svg{width:16px;height:16px;fill:#fff;margin-left:3px}
+.video b{display:block;color:#fff}
+.video span{font-size:15px;color:#c9d2d8}
+.reading{border-left:4px solid var(--acc);padding:6px 0 6px 16px;margin-top:26px;max-width:90ch}
+.reading p{margin:0}
+
+.roles{border-collapse:collapse;width:100%;font-size:16px;margin:10px 0 22px}
+.roles th,.roles td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.roles thead th{font-weight:600;color:var(--mute);font-size:14px}
+.roles td:first-child{font-weight:600;white-space:nowrap}
+.roles tr.be td{background:var(--opensoft)}
+@media(max-width:640px){.roles thead{display:none}.roles tr{display:grid;padding:8px 0;border-bottom:1px solid var(--line)}.roles td{border:0;padding:2px 0}}
+
+.steps{list-style:none;padding:0;margin:10px 0 0;max-width:90ch}
+.steps li{display:grid;grid-template-columns:140px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps li>b{font-family:"Source Serif 4",Georgia,serif;font-size:18px;color:var(--closed)}
+.steps p{margin:0 0 .4em}
+@media(max-width:600px){.steps li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.note{background:var(--warn);border-radius:10px;padding:14px 18px;margin-top:22px;max-width:90ch;font-size:16px}
+.note p{margin:0 0 .5em}.note p:last-child{margin:0}
+blockquote{margin:6px 0 8px;padding-left:14px;border-left:3px solid var(--line);color:var(--mute);font-style:italic}
+
+.after{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.after div{border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.after h3{font-size:19px}
+.after p{font-size:16px}
+@media(max-width:900px){.after{grid-template-columns:minmax(0,1fr)}}
+.adrina{background:var(--slate);color:#eef2f4;border-top:0}
+.adrina h2{color:#fff}
+.adrina a{color:#fff}
+
+.verif{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--warnink);background:var(--warn);border-radius:4px;padding:0 6px;margin-left:4px;vertical-align:1px}
+#sources ol{padding-left:22px;max-width:90ch}#sources li{margin-bottom:8px}
+footer{padding:28px 0 48px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<div class="wrap">
+<p class="kicker">GDN217, gestion de l'innovation (Cnam) · Angell Bike, saison 2</p>
+<h1>Découvrir Angell : la promesse, puis les difficultés</h1>
+<p class="lead">Avant de lire les propositions d'Adrina Kabashi, il faut savoir ce que ce vélo avait de nouveau, et <b>pourquoi ces nouveautés se sont retournées contre lui</b>.</p>
+<div class="dates" aria-label="Repères">
+<div><b>2017</b>Idée de Marc Simoncini, design confié à Ora ïto</div>
+<div><b>2019</b>Présentation, « l'iPhone du vélo »</div>
+<div class="bad"><b>2024</b>Rappel d'environ 5&nbsp;000 vélos pour un risque de casse du cadre</div>
+<div class="bad"><b>Janv. 2025</b>Cessation de paiements</div>
+<div><b>Juil. 2025</b>Reprise de la marque par Rebirth</div>
+</div>
+</div>
+</header>
+<nav class="scroll" aria-label="Sections"><a href="#promesse">La promesse</a><a href="#qui">Qui fait quoi</a><a href="#difficultes">Les difficultés</a><a href="#apres">Après Angell</a><a href="#adrina">Et la saison 2 ?</a><a href="#sources">Sources</a></nav>
+
+<section id="promesse">
+<div class="wrap">
+<h2>La promesse</h2>
+<p>En novembre 2019, Marc Simoncini, fondateur de Meetic, et son associé Jules Trecco présentent leur vélo lors d'une conférence « très appelienne » [1]. Le vélo est vendu comme « l'iPhone du vélo » : un objet connecté, dessiné par un designer, que l'on achète pour ce qu'il représente autant que pour ce qu'il fait.</p>
+<div class="cards">
+<div><h3>Tout passe par le guidon</h3><p>Un écran couleur tactile de 2,4 pouces, relié à une application sur le téléphone [3], et des clignotants intégrés [4].</p></div>
+<div><h3>Un objet de designer</h3><p>Un vélo léger et épuré signé Ora ïto, vendu 2&nbsp;690&nbsp;€ au lancement, avec des premières livraisons prévues à l'été 2020 [1].</p></div>
+<div><h3>Un industriel de l'électroménager</h3><p>SEB entre au capital et devient le partenaire industriel exclusif. Le vélo est assemblé à Is-sur-Tille, en Côte-d'Or ; le cadre et les composants restent fabriqués en Asie [1].</p></div>
+</div>
+<p>Le confinement accélère tout : les commandes triplent, et l'objectif de la première année passe de 1&nbsp;500 à 10&nbsp;000 vélos [1].</p>
+<a class="video" href="https://www.youtube.com/watch?v=eIu7O6xuWLs" target="_blank" rel="noopener"><span class="play" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span><span><b>Le vélo en fonctionnement</b><span>Test vidéo des Numériques (2021) : l'usage au quotidien, et déjà quelques limites [2].</span></span></a>
+<div class="reading"><p><b>Notre lecture.</b> Chaque nouveauté est une pièce propre à Angell : l'écran, l'application, la batterie, le cadre. C'est ce qui le distinguait des autres vélos, et c'est aussi ce qui le rendra difficile à réparer.</p></div>
+</div>
+</section>
+
+<section id="qui">
+<div class="wrap">
+<h2>Qui fait quoi</h2>
+<p>Angell n'est pas conçu ni fabriqué par une seule entreprise. Le travail est réparti entre plusieurs acteurs.</p>
+<div class="scroll">
+<table class="roles">
+<thead><tr><th>Acteur</th><th>Rôle</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Angell</td><td>Porte le projet et la marque (la société s'appelle d'abord Zebra).</td><td>[1]</td></tr>
+<tr><td>Ora ïto</td><td>Dessine le vélo.</td><td>[1]</td></tr>
+<tr class="be"><td>KickMaker</td><td>Bureau d'études : participe à la conception.</td><td>[8] <span class="verif">à vérifier</span></td></tr>
+<tr><td>Fournisseurs en Asie</td><td>Fabriquent le cadre et les composants.</td><td>[1]</td></tr>
+<tr><td>SEB</td><td>Entre au capital et assemble le vélo à Is-sur-Tille, « selon les prescriptions qui nous étaient données ».</td><td>[1], [5]</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Le bureau d'études, un acteur de l'innovation</h3>
+<p>Le cours présente le bureau d'études comme l'un des acteurs de l'innovation : celui de la conception réglée, qui conçoit avec des règles connues et éprouvées. Or le cadre d'Angell sortait de l'architecture habituelle du vélo : des tubes d'aluminium emboîtés puis collés dans des pièces injectées [11]. La question devient alors : les règles éprouvées pour un cadre classique couvraient-elles ce choix ?</p>
+<p class="small">Lecture proposée par nous. Il ne s'agit pas de désigner un responsable, ce que les sources ne permettent pas, mais de voir comment la conception était répartie.</p>
+</div>
+</section>
+
+<section id="difficultes">
+<div class="wrap">
+<h2>Les difficultés</h2>
+<ol class="steps">
+<li><b>2023</b><div><p>Angell annonce que le cadre est défectueux [5].</p></div></li>
+<li><b>Nov. 2024</b><div><p>Faute de solution, Angell rappelle « près de 5&nbsp;000 exemplaires » de son vélo [5].</p></div></li>
+<li><b>Janv. 2025</b><div><p>Angell se déclare en cessation de paiements et demande l'ouverture d'une liquidation judiciaire [5]. Marc Simoncini annonce qu'il assigne SEB en justice [5], ainsi que KickMaker selon une autre source [7] <span class="verif">à vérifier</span>. SEB répond qu'il n'a fait qu'assembler :</p>
+<blockquote>« On a assemblé selon les prescriptions qui nous étaient données. [...] Chacun devrait regarder ses responsabilités. » [5]</blockquote>
+<p>Nous ne savons pas où en est la procédure.</p></div></li>
+<li><b>Pour les propriétaires</b><div><p>Plus de service après-vente ni de pièces détachées [6]. L'application ne sera plus mise à jour, et les batteries, spécifiques, ne sont plus produites [11]. Les vélos de seconde génération, qui n'ont pas le défaut du cadre, sont menacés du même sort [6].</p></div></li>
+</ol>
+<div class="note">
+<p><b>Des chiffres qui ne concordent pas.</b></p>
+<p>Vélos rappelés : « près de 5&nbsp;000 » selon France 3 [5] ; « 4&nbsp;000 à 5&nbsp;000 de première génération » selon Ellipse [6] ; 5&nbsp;000 à 7&nbsp;000 selon Transition Vélo [7] <span class="verif">à vérifier</span>.</p>
+<p>Vélos vendus : « seulement 5&nbsp;000 vélos [...] sur les cinq dernières années », selon SEB, quand on lui en avait annoncé 20&nbsp;000 par an [5].</p>
+<p>Nous retenons « environ 5&nbsp;000 vélos rappelés », en citant la source.</p>
+</div>
+</div>
+</section>
+
+<section id="apres">
+<div class="wrap">
+<h2>Après Angell</h2>
+<p>Trois réponses différentes au même problème : des milliers de vélos dont la marque a disparu.</p>
+<div class="after">
+<div><h3>Ellipse : récupérer les pièces</h3><p>La marque troyenne lance un appel à la filière, puis une collecte. En six mois, plus de 200 vélos sont démontés avec Manéo (batteries) et Cycles Services Loire (partie cycle) [6].</p><p>Les pièces standard (roues, selles, transmission) se réemploient ; les pièces propres à Angell (cockpit, batterie, électronique) sont plus difficiles à sauver [6].</p><p class="small">Ellipse aurait aussi proposé une reprise de 500&nbsp;€ par vélo jusqu'à fin février 2025 [7] <span class="verif">à vérifier</span>.</p></div>
+<div><h3>Rebirth : relancer la marque</h3><p>Le groupe Rebirth reprend Angell en juillet 2025, pour un euro symbolique. La production part à Romilly-sur-Seine, dans l'Aube [9].</p><p class="small">Selon les sources que nous n'avons pas pu lire directement : reprise du fichier clients et de 19 salariés, objectif de 6&nbsp;000 à 10&nbsp;000 vélos par an, nouveaux modèles urbains et cargos annoncés <span class="verif">à vérifier</span>.</p></div>
+<div><h3>Les clients : échanger</h3><p class="small">Les anciens propriétaires se seraient vu proposer un vélo Cowboy neuf en échange du leur, en payant une partie [10] <span class="verif">à vérifier</span>.</p></div>
+</div>
+</div>
+</section>
+
+<section id="adrina" class="adrina">
+<div class="wrap">
+<h2>Et la saison 2 ?</h2>
+<p>Le projet de diplôme d'Adrina Kabashi part de là : des vélos qui existent, dont la marque a disparu. Ellipse les démonte, Rebirth relance la marque avec de nouveaux modèles, les clients sont invités à en changer. Adrina cherche une autre voie : garder ces vélos en état de rouler, sans leur fabricant.</p>
+<p>Ses trois propositions sont détaillées dans le rendu et sur la page <a href="angell-modularite.html">Angell lu par la modularité</a>. Le parallèle avec le vélocipède Michaux est sur la page <a href="velocipede-michaux-expansion.html">La chaîne existait avant le danger</a>.</p>
+</div>
+</section>
+
+<section id="sources">
+<div class="wrap">
+<h2>Sources</h2>
+<ol>
+<li>Xavier Cadeau, « Le smartbike de Angell Bike fabriqué par SEB, c'est bien(?) », Weelz! (Ouest-France), 20 mai 2020.</li>
+<li>Les Numériques, « Avis Vélo Angell : un vélo électrique français et innovant ! », vidéo YouTube, 2021.</li>
+<li>« Le vélo électrique connecté français Angell sera fabriqué par SEB », Futura Sciences.</li>
+<li>« Angell Bike : le vélo électrique connecté en cinq points », Cleanrider.</li>
+<li>« Assigné en justice par une marque de vélos proche de la faillite, le groupe SEB répond : “on a tout fait” », France 3 Bourgogne-Franche-Comté, 28 janvier 2025.</li>
+<li>François Latour, « Les vélos Angell assemblés chez SEB sauvés grâce à une entreprise troyenne », France 3 Bourgogne-Franche-Comté, 5 juillet 2025.</li>
+<li>« Fin d'Angell, la suite : plainte contre SEB, clients énervés et reprise des vélos par Ellipse », Transition Vélo, 2025. <span class="verif">non lu directement</span></li>
+<li>« Angell Bikes en faillite : une bataille judiciaire suite au rappel des vélos », meilleur-velo-electrique.com. <span class="verif">non lu directement</span></li>
+<li>« Repris par le groupe Rebirth, les nouveaux vélos Angell seront fabriqués à Romilly-sur-Seine », Le Parisien, 19 août 2025 ; « Officiel : les vélos Angell redémarrent avec Rebirth », Cleanrider. <span class="verif">non lus directement</span></li>
+<li>« Des vélos Angell contre des Cowboy neufs : les clients doivent payer pour être indemnisés », Transition Vélo. <span class="verif">non lu directement</span></li>
+<li>Compte rendu de la soutenance de diplôme d'Adrina Kabashi, ENSCI Les Ateliers, 1<sup>er</sup> décembre 2026.</li>
+<li>Cours GDN217, Gilles Garel, Cnam : acteurs de l'innovation, conception réglée.</li>
+</ol>
+</div>
+</section>
+
+<footer><div class="wrap">GDN217, gestion de l'innovation, Cnam · Angell Bike, saison 2 · page complémentaire au rendu · Anne-Laure Thomas · février 2027</div></footer>
+</body>
+</html>
