@@ -89,10 +89,10 @@ table.dsm{border-collapse:collapse;font-size:14px;margin:0 auto}
 .hc td b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:16px;margin-bottom:4px}
 .hc td.hit{background:var(--opensoft)}
 .hc td.empty{color:var(--mute)}
-.fuji{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px}
+.fuji{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:6px}
 .fuji div{border-radius:10px;padding:14px;background:var(--soft);font-size:15px}
 .fuji div b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin-bottom:6px}
-.fuji .from{background:var(--accsoft)}.fuji .to{background:var(--opensoft)}
+.fuji .from{background:var(--accsoft)}.fuji .start{background:var(--opensoft);opacity:.75}.fuji .start .tag,.fuji .step .tag{color:var(--mute)}.fuji .to{background:var(--opensoft)}
 .fuji .tag{display:block;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px}.fuji .from .tag{color:var(--closed)}.fuji .to .tag{color:var(--kink)}
 .arrowline{font-size:14px;color:var(--mute);margin-top:10px}
 
@@ -224,14 +224,15 @@ footer{padding:28px 0 48px;font-size:14px;color:var(--mute);border-top:1px solid
 </div>
 <div>
 <h3>Rendre le vélo à ses réparateurs</h3>
-<p>Le vélo est d'ordinaire un produit ouvert : pièces standard, réparateurs indépendants. Angell l'avait fermé ; sans la marque, plus personne ne pouvait le réparer. Les propositions le ramènent vers l'ouvert : le vélo peut alors survivre à son fabricant.</p>
+<p>Dans le tableau de Fujimoto présenté en cours, la bicyclette est rangée parmi les produits ouverts et modulaires, à côté du PC : pièces standard, réparateurs indépendants. Angell l'a fait passer en fermé-intégral ; sans la marque, plus personne ne pouvait le réparer. Les propositions la ramènent vers l'ouvert, en passant par le fermé-modulaire pour les accessoires : le vélo peut alors survivre à son fabricant.</p>
 <p class="small">Grille de Takahiro Fujimoto (université de Tokyo, 2006), telle que présentée dans le cours [1] : trois types d'architecture de produit.</p>
 <div class="fuji">
-<div class="from"><span class="tag">Point de départ</span><b>Fermée-intégrale</b>Angell d'origine : cadre collé, batterie spécifique, application et écran fermés, réparation par la marque.</div>
-<div><b>Fermée-modulaire</b>Des modules, mais des interfaces propres à une entreprise.</div>
-<div class="to"><span class="tag">Cap des propositions</span><b>Ouverte-modulaire</b>Ce vers quoi tirent les propositions : applications du téléphone, moyeu mécanique, réparateurs indépendants.</div>
+<div class="start"><span class="tag">Le vélo, selon Fujimoto</span><b>Ouverte-modulaire</b>Pièces standard et interchangeables, réparables par n'importe quel atelier. C'est la case où le cours range la bicyclette.</div>
+<div class="from"><span class="tag">Angell d'origine</span><b>Fermée-intégrale</b>Cadre collé, batterie spécifique, application et écran fermés, réparation par la marque. La case de l'électronique grand public compacte : Angell se vendait comme « l'iPhone du vélo ».</div>
+<div class="step"><span class="tag">Une étape</span><b>Fermée-modulaire</b>La fixation commune : des accessoires interchangeables, sur une interface créée pour le cadre Angell (à confirmer avec Adrina).</div>
+<div class="to"><span class="tag">Cap des propositions</span><b>Ouverte-modulaire</b>Les applications du téléphone grâce à la puce Bluetooth, les réparateurs indépendants, et le moyeu mécanique s'il s'agit d'un modèle du commerce (à confirmer).</div>
 </div>
-<p class="arrowline">Lecture proposée par nous. Au jury, le designer Pierre Garner rattache l'échec d'Angell à ce choix : tout réinventer en propriétaire, sans réseau de réparateurs, quand beaucoup de fabricants utilisent des moteurs standard (Bosch, Shimano).</p>
+<p class="arrowline">Lecture proposée par nous. La case ouverte-intégrale, que Fujimoto ne retient pas, reste vide. La traverse et la matrice de perçage n'apparaissent pas dans la grille : elles réparent le cadre et ouvrent la réparation à d'autres, sans découper le vélo en modules. Au jury, le designer Pierre Garner rattache l'échec d'Angell à ce choix : tout réinventer en propriétaire, sans réseau de réparateurs, quand beaucoup de fabricants utilisent des moteurs standard (Bosch, Shimano).</p>
 <p class="arrowline">Les faits vont dans ce sens. Après l'arrêt d'Angell, l'entreprise troyenne Ellipse a collecté et démonté plus de 200 vélos. Les pièces standard (roues, selles, transmission) se réemploient ; les pièces propres à Angell (cockpit, batterie, électronique) sont celles qui posent problème [7].</p>
 <p class="arrowline">Une étude récente va dans le même sens, à grande échelle. Sur près de 300 000 start-up américaines financées par capital-risque (1976-2020), Cao, Chen et Evans observent que celles qui recombinent des modules existants (innovation architecturale) réussissent plus souvent, et que celles qui créent leurs propres modules (« invention modulaire ») échouent plus souvent [8]. Angell avait pris la seconde voie ; les propositions d'Adrina relèvent de la première. Le rapprochement est notre lecture : l'étude porte sur l'ensemble de l'économie américaine, pas sur le vélo, et ses auteurs ne définissent pas l'innovation modulaire comme Henderson et Clark. Nous n'en retenons que l'opposition entre recombiner et inventer.</p>
 </div>
